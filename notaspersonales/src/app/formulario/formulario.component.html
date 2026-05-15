@@ -1,0 +1,8 @@
+<div class="formulario">
+  <input
+    type="text"
+    [(ngModel)]="texto"
+    placeholder="Escribe tu nota aquí: "
+    (keyup.enter)="agregar()">
+  <button (click)="agregar ()">Agregar</button>
+</div>

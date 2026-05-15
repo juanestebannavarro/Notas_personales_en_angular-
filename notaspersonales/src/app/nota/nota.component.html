@@ -1,0 +1,11 @@
+<div class="nota" [class.importante]="nota.importante">
+  <p>{{ nota.texto }}</p>
+  <div class="acciones">
+    <button class="btn-importante" (click)="importante.emit(nota.id)">
+      {{ nota.importante ? ' Importante' : ' Marcar' }}
+    </button>
+    <button class="btn-eliminar" (click)="eliminar.emit(nota.id)">
+       Eliminar
+    </button>
+  </div>
+</div>

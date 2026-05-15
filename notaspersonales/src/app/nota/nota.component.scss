@@ -1,0 +1,47 @@
+.nota {
+  background: #313244;
+  border-radius: 20px;
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.3s;
+
+  p {
+    margin: 0;
+    font-size: 1rem;
+    color: #cdd6f4;
+  }
+
+  .acciones {
+    display: flex;
+    gap: 8px;
+
+    button {
+      padding: 8px 12px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: bold;
+      transition: background 0.2s;
+    }
+
+    .btn-importante {
+      background: #f9e2af;
+      color: #1e1e2e;
+      &:hover { background: #f5c842; }
+    }
+
+    .btn-eliminar {
+      background: #f38ba8;
+      color: #1e1e2e;
+      &:hover { background: #e06c8b; }
+    }
+  }
+
+  &.importante {
+    background: #45475a;
+    border-left: 4px solid #f9e2af;
+  }
+}

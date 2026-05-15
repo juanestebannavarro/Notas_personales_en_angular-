@@ -1,0 +1,13 @@
+<div class="contenedor">
+  <h1>Mis Notas</h1>
+  <app-formulario (notaAgregada)="agregarNota($event)"></app-formulario>
+  <div class="lista">
+    <app-nota
+      *ngFor="let nota of notas"
+      [nota]="nota"
+      (importante)="marcarImportante($event)"
+      (eliminar)="eliminarNota($event)">
+    </app-nota>
+  </div>
+  <p *ngIf="notas.length === 0" class="vacio"> No hay notas en este momento...</p>
+</div>
